@@ -1,0 +1,67 @@
+[ {
+  "nombre" : "1. Neptuno",
+  "latitud" : 40.4158,
+  "longitud" : -3.6932,
+  "tiempoEstimado" : 10,
+  "description" : "Inicio de la ruta turística monumental en la Plaza de Neptuno."
+}, {
+  "nombre" : "2. Puerta de Alcalá",
+  "latitud" : 40.4199,
+  "longitud" : -3.6888,
+  "tiempoEstimado" : 10,
+  "description" : "Monumento histórico neoclásico junto al Parque del Retiro."
+}, {
+  "nombre" : "3. Casa Árabe",
+  "latitud" : 40.4203,
+  "longitud" : -3.6811,
+  "tiempoEstimado" : 10,
+  "description" : "Centro cultural y arquitectónico mudéjar."
+}, {
+  "nombre" : "4. Goya",
+  "latitud" : 40.4251,
+  "longitud" : -3.6741,
+  "tiempoEstimado" : 10,
+  "description" : "Exclusiva zona comercial y residencial del distrito de Salamanca."
+}, {
+  "nombre" : "5. Plaza de Toros",
+  "latitud" : 40.4321,
+  "longitud" : -3.6633,
+  "tiempoEstimado" : 10,
+  "description" : "Histórica plaza de Las Ventas de Madrid."
+}, {
+  "nombre" : "6. Colón",
+  "latitud" : 40.4252,
+  "longitud" : -3.6906,
+  "tiempoEstimado" : 10,
+  "description" : "Plaza monumental con bandera conmemorativa gigante."
+}, {
+  "nombre" : "7. Bilbao",
+  "latitud" : 40.429,
+  "longitud" : -3.7021,
+  "tiempoEstimado" : 10,
+  "description" : "Zona tradicional de cafés, ocio y encuentro juvenil madrileño."
+}, {
+  "nombre" : "8. Malasaña",
+  "latitud" : 40.4262,
+  "longitud" : -3.7042,
+  "tiempoEstimado" : 10,
+  "description" : "Barrio bohemio y epicentro histórico del movimiento contracultural."
+}, {
+  "nombre" : "9. Callao",
+  "latitud" : 40.4197,
+  "longitud" : -3.7058,
+  "tiempoEstimado" : 10,
+  "description" : "Plaza céntrica comercial de alta afluencia de teatros y cines."
+}, {
+  "nombre" : "10. Gran Vía",
+  "latitud" : 40.4196,
+  "longitud" : -3.7013,
+  "tiempoEstimado" : 10,
+  "description" : "Punto final de llegada de nuestra arteria principal del recorrido."
+}, {
+  "nombre" : "11. Palacio Real de Madrid",
+  "latitud" : 40.41814078547579,
+  "longitud" : -3.7143360359027753,
+  "tiempoEstimado" : 10,
+  "description" : "Palacio del siglo XVIII para ocasiones de estado y visitas guiadas por salones con arte y antigüedades"
+} ]

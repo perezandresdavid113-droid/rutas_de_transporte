@@ -1,0 +1,33 @@
+{
+  "nombreRuta": "Contemporary Madrid",
+  "paradas": [
+    {
+      "nombre": "NEPTUNO",
+      "latitud": 40.415,
+      "longitud": -3.693,
+      "tiempoEstimado": 10,
+      "descripcion": "Punto de Inicio"
+    },
+    {
+      "nombre": "PUERTA DE ALCALA",
+      "latitud": 40.420,
+      "longitud": -3.688,
+      "tiempoEstimado": 10,
+      "descripcion": "Estación Plaza"
+    },
+    {
+      "nombre": "CASA ARABE",
+      "latitud": 40.421,
+      "longitud": -3.681,
+      "tiempoEstimado": 10,
+      "descripcion": "Zona Cultural"
+    },
+    {
+      "nombre": "GOYA",
+      "latitud": 40.424,
+      "longitud": -3.679,
+      "tiempoEstimado": 10,
+      "descripcion": "Estación Comercial"
+    }
+  ]
+}
